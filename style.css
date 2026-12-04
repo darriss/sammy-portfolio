@@ -93,7 +93,6 @@ section {
   justify-content: flex-end;
   padding: 20px 30px;
   background: #000;
-  border-radius: 0 0 8px 8px;
   box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
   z-index: 1030;
 }
