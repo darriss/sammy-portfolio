@@ -179,6 +179,7 @@ section {
   flex-direction: column;
   justify-content: center;
   gap: 32px;
+  padding-left: 1in;   /* new line: moves the heading, text, and buttons 1 inch right */
 }
 .hero h1 {
   font-size: clamp(3rem, 9vw, 7.5rem);
