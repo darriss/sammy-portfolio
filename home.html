@@ -1,27 +1,82 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
-    <title>Sammy's Portfolio</title>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
-    <link rel="stylesheet" type="text/css" href="style.css" /> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sammy | Communications and Storytelling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Kode+Mono:wght@500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+
 </head>
 <body>
-    <ul class="navbar">
-        <li><a href="#">About</a></li>
-        <li class="center"><a href="#">Portfolio</a></li>
-        <li class="upward"><a href="#">Services</a></li>
-        <li class="forward"><a href="projects.html">Projects</a></li>
-    </ul>
-    <br><br>
-    <h1>SAMMY DARRIS</h1>
-    <br><br>
-    <img id="headshot" src="images/freeheadshot.png" alt="Sammy's headshot">
-    <p id="aboutme">My name is Samantha Darris, and I am a young professional living in New York City. I 
-        am currently the Communications and Outreach Associate at the City Bar Justice Center,
-        looking to become a full-time web developer. 
-    </p>
+
+<nav class="navbar">
+  <a class="logo" href="#">Sammy</a>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#officiating">Officiating</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <h1>Stories people read, watch, and say yes to.</h1>
+  <p>I write annual reports and press releases, produce videos, and officiate weddings. Every one starts with listening.</p>
+  <div class="actions">
+    <a class="btn fill" href="#work">See my work</a>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<section id="work">
+  <h2>Selected work</h2>
+
+  <!-- Top feature: annual reports. Replace the cover blocks with real cover images. -->
+  <div class="feature">
+    <div class="covers" aria-hidden="true">
+      <div class="cover back"></div>
+      <div class="cover front">Annual Report<small>Add your cover image</small></div>
+    </div>
+    <div class="text">
+      <h3>Annual reports</h3>
+      <p>A year of data, programs, and people, shaped into a story that donors and partners want to finish reading.</p>
+      <a class="more" href="#">See the reports</a>
+    </div>
+  </div>
+
+  <div class="pair">
+    <a class="tile video" href="#">
+      <span class="play" aria-hidden="true"></span>
+      <h3>Videos</h3>
+      <p>Short films and social video, from script to final cut.</p>
+      <span class="more">Watch the videos</span>
+    </a>
+    <a class="tile press" href="#">
+      <h3>Press releases</h3>
+      <p>Clear, quotable news that journalists can use right away.</p>
+      <span class="more">Read the releases</span>
+    </a>
+  </div>
+</section>
+
+<section id="officiating" class="officiating">
+  <div class="text">
+    <h2>Your ceremony, in your words.</h2>
+    <p>I write and perform wedding ceremonies that sound like the two of you: the story, the vows, and the moment you say yes.</p>
+    <a class="btn dark" href="#contact">Ask about your date</a>
+  </div>
+  <blockquote>
+    “Add a short couple testimonial here.”
+    <cite>Couple names, wedding date</cite>
+  </blockquote>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Have a story to tell?</h2>
+  <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a>
+  <small>&copy; 2026 Sammy</small>
+</section>
+
 </body>
 </html>
