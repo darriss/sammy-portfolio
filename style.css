@@ -30,6 +30,15 @@ body {
     sans-serif;
   color: var(--black);
 }
+
+.photo {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;   /* crops instead of stretching */
+  justify-self: center;
+}
+
 h1,
 h2,
 h3 {
